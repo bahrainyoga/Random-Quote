@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+
+.pembungkusutama{
+    width: 450px;
+    padding: 10px;
+    margin: auto;
+    margin-top: 13rem;
+    border-radius: 10px;
+    background-color: grey;
+}
+
+.pembungkusutama>.judul-utama{
+    text-align: center;
+    margin: 10px;
+    position: relative;
+    color: grey;
+}
+
+.pembungkusutama>.judul-utama::before{
+    content: attr(data-text);
+    width: 0;
+    padding-right: 6px;
+    color: white;
+    position: absolute;
+    border-right: 10px solid white;
+    white-space: nowrap;
+    height: 100%;
+    overflow: hidden;
+    animation: typing 4s steps(11,end) infinite, blink 0.75s step-end infinite;
+}
+
+@keyframes typing {
+  0% {
+    width: 0%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  50% {
+    border-color: transparent;
+  }
+}
+
+.pembungkus-quote>.text-quote {
+  text-align: center;
+  color: white;
+}
+
+.pembungkus-button {
+  display: flex;
+  justify-content: center;
+  margin-top: 15px;
+}
+
+.button-quote {
+  width: 100px;
+  padding: 5px;
+  border-radius: 10px;
+  margin: auto;
+}
+
+.author {
+  text-align: center;
+  margin-top: 10px;
+}
+
